@@ -157,6 +157,8 @@ DATABASES = {
     "default": {
         "ENGINE": "django.contrib.gis.db.backends.spatialite",
         "NAME": optional("DB_NAME", "db.sqlite3"),
+        "HOST": optional("DB_HOST", ""),
+        "PORT": optional("DB_PORT", ""),
         "CONN_MAX_AGE": 300,
         "CONN_HEALTH_CHECKS": True,
     }
