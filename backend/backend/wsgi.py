@@ -9,6 +9,9 @@ https://docs.djangoproject.com/en/6.0/howto/deployment/wsgi/
 
 import os
 
+import truststore
+truststore.inject_into_ssl()
+
 from django.core.wsgi import get_wsgi_application
 from opentelemetry.instrumentation.auto_instrumentation import initialize
 
